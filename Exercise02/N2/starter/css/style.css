@@ -1,0 +1,43 @@
+body {
+  font-family: 'Work Sans', Arial, sans-serif;
+  line-height: 1.5;
+  color: #2e2a26;
+  background-color: #f6f1ea;
+}
+
+.site-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #8a3d1c;
+}
+
+h1 {
+  font-size: 1.75rem;
+  color: #8a3d1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.dish-card {
+  width: 20rem;
+  margin: 0 auto 1.5rem;
+  padding: 1rem 1.25rem 1.5rem 1.25rem;
+  border: 1px solid #d8cfc4;
+  border-left: 6px solid #b4532a;
+  border-radius: 10px;
+}
+
+.dish-name {
+  margin: 0 0 0.5rem;
+}
+
+.dish-price {
+  margin: 0;
+}
+
+footer {
+  font-size: 0.875rem;
+  color: #5b534b;
+}
